@@ -366,7 +366,9 @@ const loadUI = async () => {
         window.postMessage({
           type: 'GET_PRICING',
           data: {
-            licenseTrigger: 'ACTIVATE',
+            licenseTrigger: {
+              type: 'ACTIVATE',
+            },
             origin: path.data?.origin ?? 'UNKNOWN',
           },
         }),
